@@ -1,6 +1,6 @@
 ## Important pages to look at 
 
-[project guidelines](https://github.com/70AdmiralString/IsThisATroll_analysis/wiki/Project-guidelines)     
+[Project Guidelines](https://github.com/70AdmiralString/IsThisATroll_analysis/wiki/Project-guidelines)     
 Please follow the project guidelines
 
 [Data Pipeline](https://github.com/70AdmiralString/IsThisATroll_analysis/wiki/Data-Pipeline)     
