@@ -22,7 +22,7 @@
 | subreddit | Provides an instance of Subreddit. The subreddit that the comment belongs to. |
 | subreddit_id | The subreddit ID that the comment belongs to. |
 
-## Attribute 
+## Redditor Attribute 
 
  |  Attribute                      |       Description |
  |  ----------------------------------- | --------------------------------------------- |
