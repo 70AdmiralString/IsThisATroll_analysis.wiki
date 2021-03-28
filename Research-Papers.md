@@ -7,6 +7,8 @@
 [Community Interactions](https://snap.stanford.edu/conflict/)
 
 [Detecting Trolls at the Comment Level](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1194/reports/custom/15739845.pdf)
+It also identifies a way to use Google BigQuery to get the a randomly selected set of "normal users". We just have to assume that none of them are trolls. 
+
 
 # Other useful pages
 [This is basically our project idea](https://towardsdatascience.com/identifying-trolls-and-bots-on-reddit-with-machine-learning-709da5970af1)
