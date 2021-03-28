@@ -25,5 +25,7 @@ Here is an (incomplete) list of proposed simple features. These features come di
 | ``comments_per_day`` | Average number of comments per day | Numerical |
 | ``num_slurs_used`` | Number of racial/sexists/bigoted slurs used in all posts/comments (with exceptions in specific subreddits) | Numerical |
 | ``frequency_low_karma_posts`` | How many times per week does the user submit posts with which earn less than 20 total Karma? | Numerical |
-
+| ``member_of_[subreddit]`` | Posted/commented at least twice to specific subreddit | Boolean |
+| ``favorite_subreddits`` | Which subreddit does this user post/comment in the most? | Categorical |
+| ``regional_subreddit`` | What is the smallest regional subreddit (City<State<Country<Continent) this user posts/comments in? | Categorical |
 
