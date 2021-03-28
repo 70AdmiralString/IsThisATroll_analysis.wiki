@@ -1,1 +1,1 @@
-Welcome to the IsThisATroll_analysis wiki!
+Please follow the [project guidelines](https://github.com/70AdmiralString/IsThisATroll_analysis/wiki/Coding-guidelines).
