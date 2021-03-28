@@ -1,5 +1,6 @@
-# Praw data
-## Redditor Attributes
+# Redditor Attributes
+
+In Praw, reddit user info is stored as an object of the ``redditor`` class. Below is a list of the attributes that reddit.com thinks are important. 
 
  |  Attribute                      |       Description |
  |  ----------------------------------- | --------------------------------------------- |
