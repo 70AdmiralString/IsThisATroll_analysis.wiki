@@ -1,3 +1,8 @@
-Reddit's 2017 Transparency report ([here](https://www.reddit.com/r/announcements/comments/8bb85p/reddits_2017_transparency_report_and_suspect/) and [here](https://www.redditinc.com/policies/transparency-report)) found 944 reddit trolls. A list of them appear [here](https://www.reddit.com/wiki/suspiciousaccounts). There might be a problem with accessing the comment information from these accounts. Reddit might have deleted some info.
+# Training Data
 
-[Here](https://www.reddit.com/r/redditsecurity/comments/e74nml/suspected_campaign_from_russia_on_reddit/) is another reddit post identifying 61 Russian trolls. 
+We want to classify reddit users into categories. This might be more than just Troll or Not Troll. 
+
+## Trolls 
+[Lists of Trolls Here](https://github.com/70AdmiralString/IsThisATroll_analysis/wiki/List-of-Known-Trolls)     
+
+## Bots
