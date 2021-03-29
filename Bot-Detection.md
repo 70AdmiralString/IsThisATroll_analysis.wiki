@@ -1,1 +1,3 @@
 [Here](https://www.reddit.com/r/botwatch/comments/1wg6f6/bot_list_i_built_a_bot_to_find_other_bots_so_far/) is a reddit post by someone who made a Bot to detect other bots. It's 7 years old but he does provide a detailed explanation of the AI and a [list of 169 found bots](https://www.reddit.com/r/botwatch/comments/1wg6f6/bot_list_i_built_a_bot_to_find_other_bots_so_far/cf1nu8p/). 
+
+The subreddit [Bot Watch](https://www.reddit.com/r/botwatch/) is also a great place to find active bots.
