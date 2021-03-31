@@ -13,3 +13,5 @@ It also identifies a way to use Google BigQuery to get the a randomly selected s
 
 # Other useful pages
 [This is basically our project idea](https://towardsdatascience.com/identifying-trolls-and-bots-on-reddit-with-machine-learning-709da5970af1)
+
+[Less sophisticated detection algorith](https://github.com/calebshortt/shillbot)
