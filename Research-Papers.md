@@ -17,4 +17,4 @@ It also identifies a way to use Google BigQuery to get the a randomly selected s
 [Less sophisticated detection algorithm](https://calebshortt.com/2019/02/03/shillbot-a-study-in-identifying-reddit-trolls-through-machine-learning/)
 
 # Other useful sites
-[Five Thirty Eight](https://fivethirtyeight.com/features/dissecting-trumps-most-rabid-online-following/)
+[Five Thirty Eight article](https://fivethirtyeight.com/features/dissecting-trumps-most-rabid-online-following/)
